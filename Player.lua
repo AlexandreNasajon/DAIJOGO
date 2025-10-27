@@ -2,7 +2,7 @@ local Player = {}
 
 
 Player[1] = {
-    life = 100,
+    life = 30,
     gold = 0,
     magic = 1,
     ultra = 1,
@@ -23,7 +23,7 @@ Player[1] = {
 }
 
 Player[2] = {
-    life = 100,
+    life = 30,
     gold = 0,
     magic = 1,
     ultra = 1,
